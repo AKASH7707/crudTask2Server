@@ -1,0 +1,14 @@
+{
+  "movies": [
+    {
+      "name": "Avengers",
+      "genre": "action",
+      "id": 1
+    },
+    {
+      "name": "Resident Evil",
+      "genre": "horror",
+      "id": 2
+    }
+  ]
+}
